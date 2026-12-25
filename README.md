@@ -118,6 +118,22 @@ Open `http://localhost:5173` in your browser.
 - Environment variables and credentials are excluded from version control.
 - User expense records are isolated by authenticated account.
 
+
+## Application Screenshots
+
+### Dashboard
+![Monetra Dashboard](screenshots/dashboard.png)
+
+### Transactions
+![Monetra Transactions](screenshots/transactions.png)
+
+### Analytics
+![Monetra Analytics](screenshots/analytics.png)
+
+### Account Settings
+![Monetra Account](screenshots/account.png)
+
+
 ## Author
 
 **Vivek Anil**
