@@ -133,6 +133,10 @@ Open `http://localhost:5173` in your browser.
 ### Account Settings
 ![Monetra Account](screenshots/account.png)
 
+## System Architecture
+
+![Monetra System Architecture](screenshots/architecture.png)
+
 
 ## Author
 
